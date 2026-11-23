@@ -3,55 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sol Kim Portfolio Website</title>
+  <title>Sol Kim Portfolio Website|Work</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="visually-hidden" href="#main">Skip to main content</a>  
   <header class="site-header">
-<a href="index.html" aria-label="site-logo"> <img src="Image/Logo_SolKim_lt.svg" alt="site logo" width="50"></a>
+<a href="index.html"> <img src="Image/Logo_SolKim_lt.svg" alt="Sol Kim Portfolio Website|Home" width="50"></a>
     <nav aria-label="Main navigation">
       <ul class="nav-list">
         <li><a href="index.html" >Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a aria-current="page" href="#">Work</a></li>
+        <li><a aria-current="page" href="work.html">Work</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section class="page-header">
-        <h1> WIP </h1>
-    </section>
-
-    <section class="work">
-      <section class="work-list">
-        <nav aria-label="work-list navigation">
-            <ul class="work-list">
-                <li><a href="#"> case study</a>
-                <li><a href="#"> graphic design</a>
-                <li><a href="#"> motion graphic</a>                
-                <li><a href="#"> illustration</a>
-            </ul>
-        </nav>          
-      </section>    
-      <section class="work-content-wrapper">
+  <main id="main">
+    <h1> Work </h1>           
+    <div class="work">
+      <nav aria-label="work-list navigation">
+          <ul class="work-list">
+              <li><a href="#"> case study</a>
+              <li><a href="#"> graphic design</a>
+              <li><a href="#"> motion graphic</a>                
+              <li><a href="#"> illustration</a>
+          </ul>
+      </nav>    
+ 
+      <div class="work-content-wrapper">
         <div class="post-list">
           <article class="post">
             <h2>Punk’s Not Dead, It’s in My Design: Crafting "Rules of Punk" Magazine</h2>
             <p>A publication about punk needs to embody the raw energy of punk culture, not just in its editorial content, but through its visual identity. Additionally, as a collaborative team project, the key design challenge was maintaining a cohesive brand direction across all pages while allowing each designer to express their unique personal style.</p>
             <picture>
-              <source media="(width < 600px)"srcset="Image/Mockup-Punk-Cover1_600px.webp"/> 
-              <source media="(width >= 600px)"srcset="Image/Mockup-Punk-Cover1_1200px.webp"/>               
+              <source media="(width < 600px)" srcset="Image/Mockup-Punk-Cover1_600px.webp"/> 
+              <source media="(width >= 600px)" srcset="Image/Mockup-Punk-Cover1_1200px.webp"/>               
               <img src ="Image/Mockup-Punk-Cover1_1200px.webp" alt="Book Cover mockup with a punk-style layout featuring torn paper collage and vivid color ">
             </picture>
             <p>The objective was to create a beginner-friendly editorial publication that introduced punk culture through an expressive and authentic visual language. At the same time, the project needed a flexible design direction that could bring together multiple designers' individual styles without losing the identity of the publication. </p>
-            <img srcset="Image/Mockup-Punk-Openbook1_400px.webp 480w, Image/Mockup-Punk-Openbook1_1200px.webp 800w"
+            <img srcset="Image/Mockup-Punk-Openbook1_400px.webp 400w, Image/Mockup-Punk-Openbook1_1200px.webp 800w"
             sizes="(width <= 600px) 480px,1200px"
             src="Image/Mockup-Punk-Openbook1_1200px.webp"
             alt="Open book mockup with a punk-style layout featuring torn paper collage and vivid color" />
           </article>
-          
           <video class ="practice-video"
           controls
           width="480"
@@ -74,14 +70,9 @@
         alt="Static poster image for reduced motion">
         <p>Above is my practice video.</p>
         </div>
-      </section>
-    </sections>
-</main>
-
-
-
-
-
+      </div>
+    </section>
+  </main>
   <footer class="site-footer">
     <p> Add a footer content here  </p>
   </footer>

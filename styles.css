@@ -185,7 +185,6 @@
   .card{  
     /*Created a responsive square container with AI help*/
     display: grid;
-
     overflow: hidden;
     position:relative;
     margin:0;
@@ -196,8 +195,9 @@
     position: absolute;
     margin: 0;
     top: 0;
-    left: var(--space-s);
-    padding:0;
+    left: var(--space-xs);
+    -webkit-text-stroke: 4px var(--color-background);
+    paint-order: stroke fill;
   }
 
   .card p {
@@ -314,14 +314,15 @@
   }
 
   /* focus */
-  video:focus-visible textarea:focus-visible, input:focus-visible {
+  a:focus-visible, video:focus-visible, textarea:focus-visible, input:focus-visible{
   outline: 2px dashed var(--color-text);
   border-radius: var(--radius-s);
   box-shadow: var(--box-shadow-s);
+  outline-offset: -5px;
   }
 
   /* hover */
-  main a:hover, button:hover {
+  main a:hover, a:hover {
   background-color: var(--color-background);
   color: var(--color-primary);
   }
@@ -331,8 +332,11 @@
   transform: scale(0.95);
   }
 
+::placeholder {
+	 color: #767676;
+	 opacity: 1;
+  } 
 
-  
 }
 
 @layer overrides {
@@ -360,6 +364,7 @@
   .card h3{
     position: static;
     padding: 0 var(--space-s);
+    -webkit-text-stroke: initial;
   }
 
   .card a {
@@ -426,8 +431,8 @@
     display: grid;
     grid-template-columns: repeat(3, minmax(200px, 1fr));
   }
-  .button{
-    visibility: visible;
+  .card .button{
+    visibility: hidden;
   }
   .work {
   grid-template-columns: 1fr 3fr;

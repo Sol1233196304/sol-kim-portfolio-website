@@ -3,15 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sol Kim Portfolio Website</title>
+  <title>Sol Kim Portfolio Website|Home</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="visually-hidden" href="#main">Skip to main content</a>
+
   <header class="site-header">
-<a href="#" aria-label="site-logo"> <img src="Image/Logo_SolKim_lt.svg" alt="site logo" width="50"></a>
+<a href="index.html"> <img src="Image/Logo_SolKim_lt.svg" alt="Sol Kim Portfolio Website|Home" width="50"></a>
     <nav aria-label="Main navigation">
       <ul class="nav-list">
-        <li><a aria-current="page" href="#">Home</a></li>
+        <li><a aria-current="page" href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="work.html">Work</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -19,11 +21,11 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="hero-wrapper">
         <h1 class="visually-hidden"> Sol Kim </h1>
-        <p><button class="button" href="#about">See More</button></p>
+        <p><button class="button" >See More</button></p>
       </div>
     </section>
 
@@ -37,7 +39,7 @@
           <div class="card-wrapper">
             <article class="card">
               <h3>Case Study 1</h3>
-              <a href="work.html" aria-label="work_001">
+              <a href="work.html" aria-label="How do you put a fridge into your phone?">
                  <img src="Image/Mockup-OurFridge_.jpg" alt="Phone mockup of OurFridge app design showing sign-in page" >
               </a>
               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
@@ -47,8 +49,10 @@
 
           <div class="card-wrapper">
             <article class="card">
-              <h3>work 001</h3>
-              <a href="work.html" aria-label="work_001"> <img src="Image/Mockup-Punk-Openbook1.png" alt="Open book spread mockup with a punk-style layout featuring torn paper collage and vivid color " >
+              <h3>Case Study 2</h3>
+              
+              <a href="work.html" >
+                 <img src="Image/Mockup-Punk-Openbook1.png" alt="Punk’s not dead. It’s in my design." >
               </a>
               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
               <button class="button">View</button>
@@ -57,45 +61,18 @@
         
           <div class="card-wrapper">
             <article class="card">
-              <h3>work 001</h3>
-              <a href="work.html" aria-label="work_001"> <img src="Image/Mockup-SCAP-Documentation_.jpg" alt="Printed Starbucks training guide mockup with a character illustration" >
+              <h3>Case Study 3</h3>
+              <a href="work.html"> <img src="Image/Mockup-SCAP-Documentation_.jpg" alt="Take a peek at how Starbucks trains baristas." >
               </a>
               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
               <button class="button">View</button>
             </article>
           </div>      
 
-          <div class="card-wrapper">
-            <article class="card">
-              <h3>work 001</h3>
-              <a href="work.html" aria-label="work_001"> <img src="Image/Mockup-SCAP-screen_535px.jpg" alt="Book mockup with a punk-style layout featuring torn paper collage and vivid color" >
-              </a>
-              <p>Work summary</p>
-              <button class="button">View</button>
-            </article>
-          </div>      
         </div>
       </div>
     </section>
 
-    <section class="section" id="contact">
-      <div class="contact-form-wrapper">
-        <h2>Contact</h2>
-        <form class="contact-form">
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" required>
-
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" required>
-
-          <label for="message">message</label>
-          <textarea id= "message" name="message" rows="7" required>  </textarea>
-          </select>
-
-          <button class="button" type="submit">Submit interest</button>
-        </form>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">

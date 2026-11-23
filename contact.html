@@ -3,38 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sol Kim Portfolio Website</title>
+  <title>Sol Kim Portfolio Website|Contact</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="visually-hidden" href="#main">Skip to main content</a>
   <header class="site-header">
-<a href="index.html" aria-label="site-logo"> <img src="Image/Logo_SolKim_lt.svg" alt="site logo" width="50"></a>
+<a href="index.html"> <img src="Image/Logo_SolKim_lt.svg" alt="Sol Kim Portfolio Website|Home" width="50"></a>
     <nav aria-label="Main navigation">
       <ul class="nav-list">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="work.html">Work</a></li>
-        <li><a aria-current="page" href="#">Contact</a></li>
+        <li><a aria-current="page" href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
 
     <section class="section" id="contact">
       <div class="contact-form-wrapper">
         <h1>Contact</h1>
         <form class="contact-form">
           <label for="name">Name</label>
-          <input id="name" name="name" type="text" required>
+          <input id="name" name="name" type="text">
 
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" required>
+          <label for="email">Email(required)</label>
+          <input id="email" name="email" type="email" placeholder="joe@example.com" required >
 
           <label for="message">message</label>
           <textarea id= "message" name="message" rows="7" required>  </textarea>
-          </select>
-
           <button class="button" type="submit">Submit interest</button>
         </form>
       </div>
