@@ -11,7 +11,7 @@
   }
 
   body {
-    margin: 0;
+    margin: var(--space-none);
   }
 
   a {
@@ -36,14 +36,14 @@
     --font-weight-bold: 700;
     --accent-font: 'Momo Trust Display', 'sans-serif';
     
-
-    --font-s: 0.75rem; /*  */ 
+    --font-xs: 0.75rem; /* caption */ 
+    --font-s: 0.75rem; /* tag */ 
     --font-med: 1rem; /* p */
-    --font-lg: 1.25rem; /* subtitle */
-    --font-xlg: 2rem; /* title */
-    --font-2xlg: 2.5rem; /* heading */ 
-    --step-0: clamp(1rem, .96rem + .2vw, 1.125rem);
-    --step-3: clamp(1.75rem, 1.4rem + 1.5vw, 2.75rem);
+    --font-lg: 1.25rem; /* h3 */
+    --font-xlg: 1.65rem; /* h2 */
+    --font-2xlg: 2rem; /* h1 */ 
+    --step-0: clamp(0.75rem, .96rem + .2vw, 1rem);
+    --step-3: clamp(1.75rem, 2rem + 1.5vw, 2.75rem);
     --measure: 68ch;
 
     /* spacing */ 
@@ -75,7 +75,11 @@
   }
 
   header{
-    margin: var(--space-xlg);
+    padding: var(--space-xlg);
+  }
+  
+  header img{
+  width: clamp(50px, 15vw, 120px);
   }
 
   main {
@@ -84,15 +88,15 @@
   }
 
   p {
-    margin: var(--space-none) none var(--space-lg);
+    margin: var(--space-none) var(--space-none) var(--space-s);
     text-align: left;
-    padding: var(--space-xs) var(--space-xs) var(--space-med);
+    padding: var(--space-xs) ;
     max-inline-size: 65ch;
   }
 
   .section {
     margin-inline: auto;
-    margin-block: var(--space-none) var(--space-lg);
+    margin-block: var(--space-none) var(--space-xs);
     padding: var(--space-s) var(--space-xlg);
     position: relative;
   }
@@ -105,23 +109,44 @@
     font-family: var(--body-font);
     font-size: var(--step-3);
     font-weight: var(--font-weight-bold);
-    margin: var(--space-lg) var(--space-none);
+    margin: var(--space-med) var(--space-none);
     padding-left: var(--space-med);
   }
 
   h2 {
     margin-block-start: var(--space-none);
-    font-size: var(--font-lg);
+    padding-inline: var(--space-med);  
+    font-size: var(--font-xlg);
+    text-align: center;
   }
 
   h3 {
-    padding: var(--space-xs) var(--space-lg);
-    font-size: var(--font-med);
+    padding: var(--space-s) ;
+    font-size: var(--font-lg) ;
+  }
+  h4 {
+    margin: var(--space-xs);
+    color: var(--color-primary);
   }
 
   .wrapper {
-    inline-size: calc(100%-var(--space-lg));
+    inline-size: calc(100% - var(--space-lg));
     margin-inline: auto;
+  }
+  .Subtitle{
+    margin: var(--space-none);
+    display: block;
+    font-size: var(--font-med);
+    color: var(--color-primary);
+    text-align: right
+  }
+  .background {
+    font-family: var(--accent-font);
+    font-size: var(--font-xs);
+    max-inline-size: 65ch;
+    border: 1px dashed var(--color-primary);   
+    border-radius: var(--radius-lg);
+
   }
 
   .practice-poster{
@@ -143,8 +168,9 @@
   /* Add page-level layout and composition classes here. */
   header {
   display: grid;
-  grid-template-columns: 2fr 1.5fr;
+  grid-template-columns: 2fr 1fr ;
   }
+
 
   nav ul {
   display: flex;
@@ -162,11 +188,11 @@
   font-family: var(--accent-font);
   color: var(--color-text);
   font-size: var(--font-s);
-  text-align:center;
+  text-align: center;
   }
 
   .Featured-work-wrapper{
-    max-width: 1200px;
+    max-width: 100%;
     margin-inline: auto;    
   } 
 
@@ -182,25 +208,30 @@
   container-type: inline-size;
 
   }
-  img{
+  
+  picture img{
     max-inline-size: 100%;
+    padding: var(--space-s);
+    display: block;
+
   }
   .card{  
     /*Created a responsive square container with AI help*/
     display: grid;
     overflow: hidden;
     position:relative;
-    margin:0;
+    margin:var(--space-none);
     aspect-ratio: 1/1;
     }
   
   .card h3{
     position: absolute;
-    margin: 0;
+    margin: var(--space-none);
     top: 0;
     left: var(--space-xs);
     -webkit-text-stroke: 4px var(--color-background);
     paint-order: stroke fill;
+    line-height: var(--font-lg);
   }
 
   .card p {
@@ -213,10 +244,11 @@
   .card img {
     width: 100%;
     height: 100%;
-    margin: 0, auto;
+    margin: var(--space-none), auto;
     object-fit: cover;
     display: block;
-  }
+    background: white;}
+    
 
   .card .button{
     visibility: hidden;
@@ -234,13 +266,31 @@
   .work ul {
   display: flex;
   flex-direction: column;
-  gap: var(--space-lg);
+  gap: var(--space-xlg);
   list-style: none;
   justify-items: flex-start;
-
   }
 
-}
+  .post ul {
+    gap: var(--space-xs);
+    margin: var(--space-none);
+    padding-inline-start: var(--space-med); 
+  }
+  .About-head {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-s);
+  }
+
+  .Profile img{
+    width: 50%;   
+    max-width: 300px; 
+    height: auto;
+    padding: var(--space-med);
+  }
+
+
+  }
 
 @layer components {
   /* Add reusable components such as buttons, cards, callouts, and forms here. */
@@ -326,7 +376,7 @@
   }
 
   /* hover */
-  main a:hover, a:hover {
+  nav a:hover{
   background-color: var(--color-background);
   color: var(--color-primary);
   }
@@ -340,7 +390,6 @@
 	 color: #767676;
 	 opacity: 1;
   } 
-
 }
 
 @layer overrides {
@@ -348,7 +397,7 @@
 
   .button {
   display: block;
-  width: 100;
+  width: 100;   /* 이걸 100%로 하니까 버튼이 전체가 됨*/
   justify-items: center;
   }
 
@@ -364,10 +413,11 @@
     display: flex;    
     flex-direction: column;
     aspect-ratio: auto;
+    padding: var(--space-none);
   }
   .card h3{
     position: static;
-    padding: 0 var(--space-s);
+    padding: var(--space-xs) var(--space-s);    
     -webkit-text-stroke: initial;
   }
 
@@ -375,15 +425,15 @@
   width: 100%;
   }
   .card img {
-    padding: var(--space-xs);
-    border-radius: var(--radius-s);
+    padding: var(--space-none);
+
     aspect-ratio: 1/1;
   } 
    
   .card p{
   visibility: visible;  
   display: block;
-  margin: 0;
+  margin: var(--space-none);
   }
 }
 @container (width > 350px) {
@@ -414,7 +464,7 @@
     grid-area: text;
     display: block;
     visibility: visible;
-    margin: 0;
+    margin: var(--space-none);
     padding: 0 var(--space-xs);
     text-align: left; 
   }
@@ -429,11 +479,11 @@
 }
 
 
-@media (width > 600px) {
+@media (width > 695px) {
       /*medium screens, .card-grid needs at least 650px+margin to maintain its layout.*/
   .card-list {
     display: grid;
-    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .card .button{
     visibility: hidden;
@@ -441,18 +491,30 @@
   .work {
   grid-template-columns: 1fr 3fr;
   }
+  p{
+    max-inline-size: 85ch;
+    padding: var(--space-s);
+  }
+  .about-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-s);
+}
+
+
+
   
 }
 
-@media (width > 920px) {
+@media (width > 1020px) {
   .card-list {
     display: grid;
-    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .button{
     visibility: visible;
   }
-  
+
 }
 
 @media print {
