@@ -93,7 +93,12 @@
     padding: var(--space-xs) ;
     max-inline-size: 65ch;
   }
-
+  img{
+        display: block;
+    width: 100%;
+    height: auto;
+    padding: var(--space-none);
+  }
   .section {
     margin-inline: auto;
     margin-block: var(--space-none) var(--space-xs);
@@ -291,6 +296,12 @@
   list-style: none;
   justify-items: flex-start;
   }
+  .mockup-images{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xs);
+  }
+
 
   .post ul {
     gap: var(--space-xs);
